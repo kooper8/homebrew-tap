@@ -3,28 +3,28 @@
 class Kooper8 < Formula
   desc "Operate Kubernetes clusters through kooper8, from a terminal or over MCP"
   homepage "https://kooper8.dev"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/kooper8/kooper8-cli/releases/download/v0.1.0/kooper8_0.1.0_darwin_arm64.tar.gz"
-      sha256 "97c79b1904effb749b1ae9769ff52aadb8d678f9c24f4c5cac0bb28e70e92354"
+      url "https://github.com/kooper8/kooper8-cli/releases/download/v0.1.1/kooper8_0.1.1_darwin_arm64.tar.gz"
+      sha256 "2989dd1356a344836fb8cb1060cd703b856d5fdc5c5fecaf1707e73493946ef0"
     end
     on_intel do
-      url "https://github.com/kooper8/kooper8-cli/releases/download/v0.1.0/kooper8_0.1.0_darwin_amd64.tar.gz"
-      sha256 "334be3b60719c34b466c952e0b640ebde6efe111fd276d3ecc2b027aa36eb525"
+      url "https://github.com/kooper8/kooper8-cli/releases/download/v0.1.1/kooper8_0.1.1_darwin_amd64.tar.gz"
+      sha256 "257a9d5276d88931bfe90b0c445769c95bfaaa205ca56a8f22e6147778e3660a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kooper8/kooper8-cli/releases/download/v0.1.0/kooper8_0.1.0_linux_arm64.tar.gz"
-      sha256 "78c71cc557210893527176c90d13c00b51620313fb15a8c543082d490ce69d65"
+      url "https://github.com/kooper8/kooper8-cli/releases/download/v0.1.1/kooper8_0.1.1_linux_arm64.tar.gz"
+      sha256 "85b8f2de9e5929fc969f9710554cbd4db9af3dc624c759dc2fc62c391d0f01c3"
     end
     on_intel do
-      url "https://github.com/kooper8/kooper8-cli/releases/download/v0.1.0/kooper8_0.1.0_linux_amd64.tar.gz"
-      sha256 "b8745b0d037ae5615d1c406aeb6cf8c564aee4caf5ff0c797f8d9d20db525ae6"
+      url "https://github.com/kooper8/kooper8-cli/releases/download/v0.1.1/kooper8_0.1.1_linux_amd64.tar.gz"
+      sha256 "b72ba567ef5244ea0bd7f6ef0866601c9c8611ae8d470a0b98e21a9d5faafb4e"
     end
   end
 
